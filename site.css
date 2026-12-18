@@ -158,6 +158,9 @@ article h2{margin-top:40px}
   .support{grid-template-columns:1fr}
   .race,.story{background-image:linear-gradient(90deg,#03080ef7,#05090ec4 50%,#03080e20),url(art/challenge.webp)}
 }
+@media(max-width:700px),(max-width:1000px) and (pointer:coarse){
+  .row>.gallery-controls{display:none}
+}
 @media(max-width:700px){
   :root{--pad:5.5vw;--nav:62px}
   .brand{gap:8px;font-size:19px}
@@ -179,7 +182,7 @@ article h2{margin-top:40px}
   .worlds small{justify-content:flex-start}
   .worlds strong{font-size:22px}
   .arrow{width:42px;height:42px}
-  .gameplay{padding-block:52px 44px}
+  .gameplay{padding-block:40px 44px}
   .gallery{margin-top:14px}
   .shot{flex-basis:92%}
   .note{font-size:13px}
