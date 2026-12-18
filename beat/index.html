@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#060b10">
+  <meta name="referrer" content="no-referrer">
+  <title>Beat my run · Dungeon Blackout</title>
+  <meta name="description" content="One cave. Four weapons. How high can you score in 60 seconds?">
+  <link rel="canonical" href="https://bhandras.github.io/dungeon/beat/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Beat my run · Dungeon Blackout">
+  <meta property="og:description" content="One cave. Four weapons. How high can you score in 60 seconds?">
+  <meta property="og:image" content="https://bhandras.github.io/dungeon/media/beat.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../art/icon.png">
+  <link rel="apple-touch-icon" href="../art/icon.png">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="../art/title.woff2">
+  <link rel="stylesheet" href="../site.css">
+  <script defer src="../site.js"></script>
+  <script defer src="challenge.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../"><img src="../art/icon.png" width="38" height="38" alt="">Dungeon Blackout</a>
+    <nav id="nav" aria-label="Main"><a href="../#gameplay">Gameplay</a><a href="../#story">Story</a><a aria-current="page" href="../beat/">Challenges</a><a href="../support/">Support</a></nav>
+    <button class="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><span></span></button>
+  </div>
+</header>
+<main class="race">
+  <div class="wrap">
+    <p class="kicker">The Hollow &nbsp; / &nbsp; 60 seconds</p>
+    <h1 id="heading">Beat my <em>run</em></h1>
+    <p id="target" class="lead">Play the same cave with the same four weapons. You have one minute to beat your friend’s score.</p>
+    <div id="ready" hidden>
+      <a id="play" class="btn"><svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor"><path d="M4 2v16l14-8z"/></svg>Open in Dungeon</a>
+      <button id="copy" class="code"></button>
+      <p class="help">Open this page in Safari on your iPhone. If the game doesn’t open, copy the code and paste it in <b>Menu → Challenges → Enter code</b>.</p>
+      <a href="./" class="text-link">Enter a different code</a>
+    </div>
+    <form id="enter">
+      <label for="code">Challenge code or link</label>
+      <div><input id="code" required maxlength="320" placeholder="D1-000000A-1904" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="error"><button class="btn">Continue</button></div>
+      <p id="error" role="alert"></p>
+      <p class="help">Want to set the score? In Dungeon Blackout, open <b>Menu → Challenges → Start a run</b>. Tap <b>Beat my run</b> at the end to send your link.</p>
+    </form>
+  </div>
+</main>
+<footer class="wrap foot">
+  <a class="brand" href="../"><img src="../art/icon.png" width="38" height="38" alt="">Dungeon Blackout</a>
+  <nav aria-label="Footer"><a aria-current="page" href="../beat/">Challenges</a><a href="../support/">Support</a><a href="../privacy/">Privacy policy</a></nav>
+  <small>© 2026 András Bánki-Horváth</small>
+</footer>
+</body>
+</html>
