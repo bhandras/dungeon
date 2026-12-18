@@ -41,7 +41,7 @@ function playTrailer(useYouTube) {
   switchVideo.textContent = useYouTube ? 'Play directly' : 'Use YouTube player';
   if (useYouTube) {
     video.pause();
-    player.src = 'https://www.youtube-nocookie.com/embed/v_0SkPuKd5k?autoplay=1&playsinline=1&rel=0';
+    player.src = 'https://www.youtube-nocookie.com/embed/SqMAW-z9iCc?autoplay=1&playsinline=1&rel=0';
   } else {
     player.removeAttribute('src');
     video.play().catch(() => {}); // Native controls stay available.
