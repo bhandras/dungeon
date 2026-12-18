@@ -19,3 +19,5 @@ GitHub Pages serves the root of main. For local preview, run `python3 -m http.se
 Keep the paths for challenges, support and privacy stable. The iPhone app and shared links use them directly.
 
 The site uses Barlow Condensed under its [font license](art/barlow-LICENSE.txt).
+
+After defeat, Share link sends a result page using a #R1- fragment. It shows the run and offers a separate untargeted 60-second challenge. Timed runs still use #D1- invitations with their actual targets. Neither link grants progress or purchases.

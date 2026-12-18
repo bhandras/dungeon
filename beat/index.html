@@ -6,11 +6,11 @@
   <meta name="theme-color" content="#060b10">
   <meta name="referrer" content="no-referrer">
   <title>Beat my run · Dungeon Blackout</title>
-  <meta name="description" content="One cave. Four weapons. How high can you score in 60 seconds?">
+  <meta name="description" content="See a shared run or take on a free 60-second challenge in The Hollow.">
   <link rel="canonical" href="https://dungeonblackout.com/beat/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Beat my run · Dungeon Blackout">
-  <meta property="og:description" content="One cave. Four weapons. How high can you score in 60 seconds?">
+  <meta property="og:description" content="See a shared run or take on a free 60-second challenge in The Hollow.">
   <meta property="og:image" content="https://dungeonblackout.com/media/beat.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="../art/icon.png">
@@ -30,9 +30,19 @@
 </header>
 <main class="race">
   <div class="wrap">
-    <p class="kicker">The Hollow &nbsp; / &nbsp; 60 seconds</p>
+    <p class="kicker" id="category">The Hollow &nbsp; / &nbsp; 60 seconds</p>
     <h1 id="heading">Beat my <em>run</em></h1>
     <p id="target" class="lead">Play the same cave with the same four weapons. You have one minute to beat your friend’s score.</p>
+    <section id="result" hidden aria-label="Run summary">
+      <dl>
+        <div><dt>Survived</dt><dd id="duration"></dd></div>
+        <div><dt>Kills</dt><dd id="kills"></dd></div>
+        <div><dt>Level</dt><dd id="level"></dd></div>
+      </dl>
+      <ul id="loadout" aria-label="Final weapons"></ul>
+      <h2>Start a new challenge</h2>
+      <p>Set your own score in The Hollow. You get 60 seconds and four free weapons.</p>
+    </section>
     <div id="ready" hidden>
       <a id="play" class="btn"><svg aria-hidden="true" viewBox="0 0 20 20" fill="currentColor"><path d="M4 2v16l14-8z"/></svg>Open in Dungeon</a>
       <button id="copy" class="code"></button>
