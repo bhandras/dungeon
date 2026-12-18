@@ -1,6 +1,14 @@
 // Invitations live only in the fragment. Never post player names or codes.
 function parseInvite(value) {
-  const parts = value.trim().replace(/^(?:https:\/\/bhandras\.github\.io\/dungeon\/beat\/|dungeonblackout:\/\/beat\/)#/, '').split('&');
+  // The iPhone app and previously shared cards still use the Pages URL.
+  const text = value.trim();
+  const base = [
+    'https://dungeonblackout.com/beat/#',
+    'https://www.dungeonblackout.com/beat/#',
+    'https://bhandras.github.io/dungeon/beat/#',
+    'dungeonblackout://beat/#'
+  ].find(prefix => text.startsWith(prefix));
+  const parts = (base ? text.slice(base.length) : text).split('&');
   if (parts.length > 2 || (parts.length === 2 && !parts[1].startsWith('by='))) return;
   const code = parts[0].toUpperCase();
   const match = /^D1-([A-Z0-9]{7})(?:-(\d{1,9}))?$/.exec(code);

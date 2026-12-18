@@ -1,6 +1,6 @@
 # Dungeon Blackout
 
-[Visit the iPhone game site](https://bhandras.github.io/dungeon/) · [Beat My Run](https://bhandras.github.io/dungeon/beat/) · [Support](https://bhandras.github.io/dungeon/support/) · [Privacy](https://bhandras.github.io/dungeon/privacy/)
+[Visit the iPhone game site](https://dungeonblackout.com/) · [Beat My Run](https://dungeonblackout.com/beat/) · [Support](https://dungeonblackout.com/support/) · [Privacy](https://dungeonblackout.com/privacy/)
 
 Blast through living caves, play solo or invite up to three friends. The browser edition has retired. This repository hosts the public website for Dungeon Blackout on iPhone.
 
