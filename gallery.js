@@ -78,8 +78,13 @@ function showShot(index) {
   current = (index + shots.length) % shots.length;
   const link = shots[current];
   const image = viewer.querySelector('img');
+  const thumbnail = link.querySelector('img');
+  image.onerror = () => {
+    image.onerror = null;
+    image.src = thumbnail.src;
+  };
   image.src = link.href;
-  image.alt = link.querySelector('img').alt;
+  image.alt = thumbnail.alt;
   viewer.querySelector('strong').textContent =
     (current + 1) + ' / ' + shots.length + '　' + link.textContent;
 }

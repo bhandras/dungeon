@@ -14,6 +14,8 @@ The iPhone app uses Universal Links for `https://dungeonblackout.com/beat/#D1-â€
 
 ## Website
 
+When replacing gallery screenshots, keep the old thumbnails and full-size files available. Cached pages and open tabs still link to them.
+
 GitHub Pages serves the root of main. For local preview, run `python3 -m http.server 8000 --bind 127.0.0.1` from this directory. Open [the homepage](http://127.0.0.1:8000/) or [an example invitation](http://127.0.0.1:8000/beat/#D1-000000A-1904&by=Nova).
 
 Keep the paths for challenges, support and privacy stable. The iPhone app and shared links use them directly.
