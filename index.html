@@ -77,7 +77,12 @@
   </section>
 </main>
 <dialog id="trailer" aria-label="Gameplay trailer"><button type="button" class="close" aria-label="Close">×</button>
-  <video controls playsinline preload="none" poster="media/poster.jpg" aria-label="27 seconds of gameplay with music and game sound effects"><source media="(max-width: 700px)" src="media/gameplay-mobile.mp4" type="video/mp4"><source src="media/gameplay.mp4" type="video/mp4"></video>
+  <iframe hidden title="Dungeon Blackout gameplay trailer on YouTube" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
+  <video hidden controls playsinline preload="none" poster="media/poster.jpg" aria-label="27 seconds of gameplay with music and game sound effects"><source media="(max-width: 700px)" src="media/gameplay-mobile.mp4" type="video/mp4"><source src="media/gameplay.mp4" type="video/mp4"></video>
+  <div class="trailer-links">
+    <button id="switchVideo" type="button">Play directly</button>
+    <a href="https://youtu.be/v_0SkPuKd5k" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a>
+  </div>
 </dialog>
 <dialog id="viewer" aria-label="Gameplay screenshot"><button type="button" class="close" aria-label="Close">×</button>
   <img alt="">

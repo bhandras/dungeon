@@ -85,6 +85,12 @@ nav a:is(:hover,[aria-current]),.help a,.text-link,.document a:not(.btn),time{co
 dialog{background:transparent;padding:54px 0 0;color:inherit;border:0;width:min(94vw,158vh,1500px);max-width:100%;max-height:100dvh}
 dialog::backdrop{background:#02060af2}
 dialog video,dialog img{width:100%;max-height:calc(100dvh - 124px);object-fit:contain}
+#trailer{width:min(94vw,calc((100dvh - 118px) * 16 / 9),1500px)}
+#trailer iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#03070a}
+.trailer-links{display:flex;align-items:center;justify-content:space-between;font-size:clamp(13px,2vw,16px);font-weight:650;gap:12px}
+.trailer-links a,.trailer-links button{padding-block:14px}
+.trailer-links a{color:var(--fire)}
+.trailer-links button:hover,.trailer-links a:hover{text-decoration:underline}
 dialog .close{position:absolute;right:0;top:0;font:32px/1 system-ui}
 dialog .row{padding-block:10px}
 dialog strong{font-size:24px}
