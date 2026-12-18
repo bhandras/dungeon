@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["9824293P56.com.bhandras.dungeonblackout"],
+        "components": [
+          { "/": "/beat/", "#": "D1-*" }
+        ]
+      }
+    ]
+  }
+}

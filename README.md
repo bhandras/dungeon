@@ -10,6 +10,8 @@ Start a run in **Menu → Challenges** on iPhone. Share the result with a friend
 
 The course, optional target and optional nickname stay in the URL fragment. There is no score server. Treat the score as a friendly target.
 
+The iPhone app uses Universal Links for `https://dungeonblackout.com/beat/#D1-…`. Keep `.well-known/apple-app-site-association` available over HTTPS without redirects. The bare challenge page, support and privacy stay on the web. Keep the custom scheme button for older builds and in-app browsers.
+
 ## Website
 
 GitHub Pages serves the root of main. For local preview, run `python3 -m http.server 8000 --bind 127.0.0.1` from this directory. Open [the homepage](http://127.0.0.1:8000/) or [an example invitation](http://127.0.0.1:8000/beat/#D1-000000A-1904&by=Nova).
