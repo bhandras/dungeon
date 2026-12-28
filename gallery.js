@@ -33,29 +33,11 @@ steps($('.worlds'), async step => {
 const viewer = $('#viewer');
 const trailer = $('#trailer');
 const video = trailer.querySelector('video');
-const player = trailer.querySelector('iframe');
-const switchVideo = $('#switchVideo');
-function playTrailer(useYouTube) {
-  video.hidden = useYouTube;
-  player.hidden = !useYouTube;
-  switchVideo.textContent = useYouTube ? 'Play directly' : 'Use YouTube player';
-  if (useYouTube) {
-    video.pause();
-    player.src = 'https://www.youtube-nocookie.com/embed/-WyMVoDE5dM?autoplay=1&playsinline=1&rel=0';
-  } else {
-    player.removeAttribute('src');
-    video.play().catch(() => {}); // Native controls stay available.
-  }
-}
 $('#watch').onclick = () => {
   trailer.showModal();
-  playTrailer(location.protocol !== 'file:');
+  video.play().catch(() => {}); // Native controls stay available.
 };
-switchVideo.onclick = () => playTrailer(player.hidden);
-trailer.onclose = () => {
-  video.pause();
-  player.removeAttribute('src');
-};
+trailer.onclose = () => video.pause();
 for (const modal of [viewer, trailer]) {
   modal.querySelector('.close').onclick = () => modal.close();
   modal.onclick = event => {
